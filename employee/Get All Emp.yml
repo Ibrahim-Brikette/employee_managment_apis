@@ -1,0 +1,21 @@
+info:
+  name: Get All Emp
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/employees
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc1NjU5ODI5LCJleHAiOjE3NzY4Njk0Mjl9.M1Lcc-ZpBuKgdPMBQRqgn-_sTfDij9tVwHCzPp48FqKqMS9ZMQ03QxMTFakvILDD
+      disabled: true
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc4NzQ2MTY3LCJleHAiOjE3Nzg3Njc3Njd9.yYXW8J_tqNv-5LoavbfMf6yuRHZ7zGpzFoJUolHkb9LASXcIjxI75YW8PK9ujcMD
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

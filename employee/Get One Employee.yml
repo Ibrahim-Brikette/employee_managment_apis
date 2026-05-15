@@ -1,0 +1,17 @@
+info:
+  name: Get One Employee
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/employees/dad4d9e4-2440-4fad-b25e-e34d71360260
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc3NzUwMzM2LCJleHAiOjE3Nzc3NzE5MzZ9.0CI9eUcJadTiK59yoL7AIIJaEiGGnG5DTapxlWF2s3U5dwQCZhSge2uQwk_7lt8_
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,15 @@
+info:
+  name: Delete Employee
+  type: http
+  seq: 1
+
+http:
+  method: DELETE
+  url: http://localhost:8080/employees/dad4d9e4-2440-4fad-b25e-e34d71360260
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

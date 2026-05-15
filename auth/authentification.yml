@@ -1,0 +1,22 @@
+info:
+  name: authentification
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/auth/signup
+  body:
+    type: json
+    data: |-
+      {
+        
+        "employeeId" : "4604da8e-09d3-415e-9006-10e9cfc2357a"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

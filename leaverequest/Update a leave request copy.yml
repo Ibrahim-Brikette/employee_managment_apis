@@ -1,0 +1,22 @@
+info:
+  name: Update a leave request copy
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8080/leaverequests/739134b0-c459-45d1-b657-0b8bfa973403
+  body:
+    type: json
+    data: |-
+      {
+        "endDate" : "2027-04-19",
+        "status" : "pending"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

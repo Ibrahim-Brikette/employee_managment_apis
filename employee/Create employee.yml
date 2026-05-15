@@ -1,0 +1,29 @@
+info:
+  name: Create employee
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/employees
+  body:
+    type: json
+    data: |
+      {
+        "firstName" : "diza",
+        "lastName": "Brikette",
+        "email": "diaz.brikette@example.com",
+        "phoneNumber": "+124669333",
+        "hireDate": "2026-04-06",
+        "position": "Chef",
+        "departement" : "de13e27a-b21a-4d07-9551-f8fecd57f9fe"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc3NzUwMzM2LCJleHAiOjE3Nzc3NzE5MzZ9.0CI9eUcJadTiK59yoL7AIIJaEiGGnG5DTapxlWF2s3U5dwQCZhSge2uQwk_7lt8_
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

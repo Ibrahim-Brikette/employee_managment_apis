@@ -1,0 +1,24 @@
+info:
+  name: Update leave request
+  type: http
+  seq: 8
+
+http:
+  method: PUT
+  url: http://localhost:8080/employees/f8835a39-f137-4b81-9c6d-3b06517fda24/leave-request/c36e795d-ef42-44c7-8188-1a00796edb29
+  body:
+    type: json
+    data: |-
+      {
+        "endDate" : "2026-05-20",
+        "status" : "finished"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc3Nzc5ODE5LCJleHAiOjE3Nzc4MDE0MTl9.b2QPFqlUxHpA3WHgj7dLT5fk3FuMmXvVKtdFjINYXq14Hk9yH-IgVbcXgJsFJvl3
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

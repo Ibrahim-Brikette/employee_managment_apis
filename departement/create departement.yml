@@ -1,0 +1,23 @@
+info:
+  name: "create departement "
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/departements
+  body:
+    type: json
+    data: |-
+      {
+        "name": "GL"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc3NTI1ODg4LCJleHAiOjE3Nzg3MzU0ODh9.Zz6BsKJ6-T-p37umH54s6qDPxyyPMe1nJLuE8AaRN-MyHrcLwqWZn70v__4yZF7H
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

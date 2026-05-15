@@ -1,0 +1,25 @@
+info:
+  name: Create leave request
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:8080/employees/4604da8e-09d3-415e-9006-10e9cfc2357a/leave-request
+  body:
+    type: json
+    data: |-
+      {
+        "startDate" : "2026-05-12",
+        "endDate" : "2026-05-19",
+        "reason" : "vacances"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiI3YzU4NmFkYy1hNDUwLTQ3YzAtOTIwZi0yZjQ4MDg5ZjVkNTkiLCJzdWIiOiJiYXJob3VtIiwiaWF0IjoxNzc3NzUwMzM2LCJleHAiOjE3Nzc3NzE5MzZ9.0CI9eUcJadTiK59yoL7AIIJaEiGGnG5DTapxlWF2s3U5dwQCZhSge2uQwk_7lt8_
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
